@@ -19,7 +19,3 @@ Gosto de transformar tarefa repetitiva em script e de deixar problema intermiten
 |---|---|
 | [asterisk-stuck-channel-watchdog](https://github.com/pedroalvessilva/asterisk-stuck-channel-watchdog) | Derruba canais "zumbi" presos em Ring no Asterisk, que deixavam ramais ocupados |
 | [grandstream-grp-automation](https://github.com/pedroalvessilva/grandstream-grp-automation) | Auditoria e migração de IP em massa de telefones Grandstream GRP26xx via API web, com dry-run, backup e rollback |
-
-### 📫 Contato
-
-[LinkedIn](https://www.linkedin.com/in/SEU-LINKEDIN)
